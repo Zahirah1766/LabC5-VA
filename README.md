@@ -1,6 +1,7 @@
 # IKB21403 Vulnerability Analysis: Chapter 5 Enumeration Lab
 
-**Student:** Zahirah
+**Student:** Siti Zahirah Amirah
+**Class** L01-B04
 **Course:** IKB21403 Vulnerability Analysis, UniKL MIIT
 **Date performed:** 17 December 2026
 **Challenges completed:** 1, 2, 3, 5, 9, 10, 16, 17, 18, 19 (10 challenges)
